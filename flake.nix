@@ -28,14 +28,14 @@
         manifestUrl = "https://antigravity-cli-auto-updater-974169037036.us-central1.run.app/manifests/${platform}.json";
         
         # Version metadata (updated automatically by CI)
-        version = "1.0.0";
+        version = "1.5.21";
         
         # Platform-specific hashes (updated automatically by CI)
         hashes = {
-          "x86_64-linux" = "sha512-XM3MAfuGPH6OVkc8bJXbp1/tT9KiQiANgM/Ex/q4Ebcz9af6slMyEwqtKY5yYn4QGOaRGlZY9PBZ724BnyEZcg==";
-          "aarch64-linux" = "";  # Will be populated when available
-          "x86_64-darwin" = "";  # Will be populated when available
-          "aarch64-darwin" = ""; # Will be populated when available
+          "x86_64-linux" = "sha512-vHBMBTnxXc9vmwZhpooqXBjWPvXocGG2dyAODC9Ey5OriSD9PbYJzVSwYVWWIHNJVREv3GSQDdqnxIrWIdwGrg==";
+          "aarch64-linux" = "sha512-Gou6LCoTl7YUvh3yEBxdrT8jilYzKDH/RkB53a+h6JP2taaPsFoPMW5QrktSl6y6k8Hd7yMLz+EZLSPBTEliPQ==";
+          "x86_64-darwin" = "sha512-ESeULDE2kNYVIvy38j0ztHY+BKbsC/rjp5ofsAvcUp8RuCIj90tO3FeocDgczClSWKDzUqCz0a22aFZEtD+ejg==";
+          "aarch64-darwin" = "sha512-V3dLTf5kUPC+YR8Qj7UyHYISkWMfzuk3L0Yw03NCakEIWyKIPEszVA8o6bZmtkpNwhtF9CBZIj7Dc+XtHvKI/g==";
         };
         
         hash = hashes.${system} or (throw "No hash available for system: ${system}");
